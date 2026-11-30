@@ -33,8 +33,9 @@ PACOTES=(
     fastfetch tmux viu chafa yazi openssh rsync curl git golang newsboat
     # Utilitarios Bash, Arquivos e Monitoramento
     coreutils findutils grep sed gawk jq tree zip unzip
-    tar htop nano vim file which util-linux procps android-tools
+    tar htop nano vim file which util-linux procps
     termux-tools termux-api p7zip nnn eza cmatrix tsu
+    android-tools scrcpy android-adb-tools
     # Dependencias reais no Termux (para Aircrack-ng e rede)
     clang make autoconf automake pkg-config wget openssl pcre zlib
     ethtool wpa-supplicant tcpdump screen iw usbutils expect
