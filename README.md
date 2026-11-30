@@ -43,7 +43,18 @@ curl -fsSL https://raw.githubusercontent.com/rbtaden/termux-setup/main/configura
   * **Biblioteca de Estudos (`~/estudos_pgn/`):** Inclui partidas clássicas individuais (`opera.pgn` de Paul Morphy, `pastor.pgn` e `capablanca.pgn`) e as **6 coleções completas** extraídas da pasta `assets/`: `Alekhine.pgn`, `Capablanca.pgn`, `Carlsen.pgn`, `Fischer.pgn`, `Kasparov.pgn` e `Tal.pgn`.
 * **Módulo Tailscale SSH (`config-ssh`):** Script utilitário instalado em `$PREFIX/bin/config-ssh` para configurar ou adicionar múltiplos hosts Tailscale SSH no `~/.ssh/config`, gerar chaves Ed25519 sem senha e criar atalhos de transferência e backup.
 * **Ferramentas de Rede, Sincronização e Sistema:** `openssh`, `rsync`, `nmap`, `traceroute`, `whois`, `netcat-openbsd`, `htop`, `tree`, `jq`, `tur-repo` e `aircrack-ng` 1.7 (instalado automaticamente conforme a arquitetura do aparelho).
-
+* **Ferramenta Android Debug Bridge (adb):** `android-tools`, e `aircrack-ng` (para se comunicar e gerenciar dispositivos Android por USB ou Wi-Fi).
+* Comandos essenciais do ADB:
+• adb devices — Lista dispositivos conectados e emuladores.
+• adb install path/to/app.apk — Instale um APK.
+• adb push local_file /sdcard/ — Copie um arquivo do seu computador para o dispositivo.
+• adb pull /sdcard/remote_file . — Copie um arquivo do dispositivo para o seu computador.
+• adb shell — Abra um shell de dispositivo interativo (ou execute um único comando como pacotes de lista adb shell pm).
+• adb pair IP:PORT & adb connect IP:PORT — Par e conexão por Wi-Fi.
+* Ferramentas de companhia úteis:
+• scrcpy — Exibir e controlar sua tela Android a partir de sua área de trabalho por USB ou TCP/IP.
+• fastboot — Flash bootloaders, partições e imagens de fábrica quando o dispositivo está no modo bootloader.
+• android-adb-tools — Open-source Android & Fastboot utilitário no GitHub para gerenciamento OTG/sem fio.
 ---
 
 ## Configuração do Tailscale SSH no Servidor (PC Host)
